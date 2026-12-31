@@ -1,0 +1,18 @@
+HOTEL SABARMATI RESIDENCY
+Day 3 – Task 2: IP Address Worksheet
+
+IPv4 Address: 172.20.10.3
+Subnet Mask: 255.255.255.240
+
+Calculations:
+
+1. Prefix Length: /28
+2. Network Address: 172.20.10.0
+3. Broadcast Address: 172.20.10.15
+4. Total Addresses: 16
+5. Usable Hosts: 16 - 2 = 14
+6. First Usable Address: 172.20.10.1
+7. Last Usable Address: 172.20.10.14
+8. Default Gateway: 172.20.10.1
+
+Result: The laptop is connected to the iPhone hotspot network 172.20.10.0/28.

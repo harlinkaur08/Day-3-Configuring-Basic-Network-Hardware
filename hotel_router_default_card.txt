@@ -1,0 +1,18 @@
+HOTEL SABARMATI RESIDENCY
+Front Desk – Router Default Setup Card
+
+Network Connection: Home Wi-Fi
+
+Router Default Gateway: 192.168.1.1
+
+DHCP Enabled: Yes
+
+DHCP Server: 192.168.1.1
+
+Lease Obtained: Thursday, December 31, 2026, 2:36:12 PM
+
+Lease Expires: Friday, January 1, 2027, 3:00:28 PM
+
+Router Login Page: router_login_page.png
+
+Note: Router settings were not changed.
